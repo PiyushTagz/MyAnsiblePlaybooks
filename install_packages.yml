@@ -1,0 +1,9 @@
+---
+- name: My playbook to install packages.
+  hosts: webservers
+  become: yes
+  tasks: 
+    - name: Install package
+      yum: 
+        name: git
+        state: installed

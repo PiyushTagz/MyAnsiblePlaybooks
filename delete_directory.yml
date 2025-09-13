@@ -1,0 +1,10 @@
+---
+- name: Deleting a directory
+  hosts: all
+  become: true
+  tasks:
+    - name: Deleting a directory and its files as well.
+      file: 
+        path: /home/ansadmin/dir1
+        state: absent
+

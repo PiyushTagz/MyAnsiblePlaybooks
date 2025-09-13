@@ -1,0 +1,6 @@
+---
+- name: This playbook is roles playbook for installing httpd
+  hosts: all
+  become: true
+  roles:
+    - setup-apache-role

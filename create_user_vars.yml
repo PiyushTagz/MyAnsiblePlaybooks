@@ -1,0 +1,10 @@
+---
+- name: This playbook creates user using variable.
+  hosts: webservers
+  become: yes
+  vars:
+    user: bunny
+  tasks:
+    - name: Creating user {{user}}
+      user:
+        name: "{{user}}"

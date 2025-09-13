@@ -1,0 +1,9 @@
+---
+- name: Crate an empty directory
+  hosts: all
+  become: yes
+  tasks:
+    - name: Creating an empty directory.
+      file: 
+        path: /home/ansadmin/dir1
+        state: directory
